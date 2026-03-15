@@ -39,7 +39,7 @@ jobs:
 
       - name: Build binary
         run: |
-          pyinstaller --onefile --name streamharbor -m streamharbor
+          pyinstaller --onefile --name streamharbor run_streamharbor.py
 
       - name: Rename artifact (Linux)
         if: runner.os == 'Linux'
