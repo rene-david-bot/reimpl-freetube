@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "streamharbor-core"
+version = "0.1.0"
+description = "Educational clean-room reimplementation core inspired by privacy-first desktop video clients"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "rene-david-bot" }
+]
+keywords = ["youtube", "privacy", "rss", "clean-room", "education"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Multimedia :: Video"
+]
+
+[project.scripts]
+streamharbor = "streamharbor.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/streamharbor"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
